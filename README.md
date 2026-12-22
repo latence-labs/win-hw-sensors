@@ -10,6 +10,15 @@ Pure-Rust user-mode hardware telemetry for Windows with zero kernel drivers and 
 - **DXGI / D3DKMT:** vendor-neutral VRAM usage via `IDXGIAdapter3::QueryVideoMemoryInfo`, hardware render adapter filtering via `D3DKMTQueryAdapterInfo`, and PDH `\GPU Engine(*)\Utilization Percentage` fallback.
 - **HWiNFO shared memory:** opportunistic, bounds-checked read-only parser for `Global\HWiNFO_SENS_SM2` to fill missing CPU/GPU readings when HWiNFO is already running.
 
+## Installation
+
+This crate is not yet published on crates.io. Add it directly from Git:
+
+```toml
+[dependencies]
+win-hw-sensors = { git = "https://github.com/latence-labs/win-hw-sensors", tag = "v0.1.0" }
+```
+
 ## Usage
 
 ```rust

@@ -1767,6 +1767,7 @@ mod tests {
 
     #[cfg(target_os = "windows")]
     #[test]
+    #[ignore = "requires physical Windows host with Turbo Boost (> 3.6 GHz)"]
     fn live_host_cpu_clocks_report_real_turbo_above_base() {
         let _lock = crate::sensor_test_lock();
         shutdown();
