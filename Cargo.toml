@@ -5,6 +5,8 @@ edition = "2021"
 description = "Pure-Rust user-mode hardware telemetry for Windows (zero kernel drivers, zero external binaries)."
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/latence-labs/win-hw-sensors"
+homepage = "https://latence.app"
+readme = "README.md"
 keywords = ["windows", "hardware", "sensors", "telemetry", "nvml"]
 categories = ["hardware-support", "os::windows-apis"]
 
